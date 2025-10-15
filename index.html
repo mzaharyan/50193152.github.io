@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор стоимости</title>
+  <link rel="stylesheet" href="assets.css">
+</head>
+<body>
+
+  <div class="calculator">
+    <h1>Калькулятор стоимости заказа</h1>
+
+    <div class="form-group">
+      <label for="quantity">Количество товара:</label>
+      <input type="text" id="quantity" placeholder="Введите количество">
+      <div id="quantityError" class="error"></div>
+    </div>
+
+    <div class="form-group">
+      <label for="product">Выберите товар:</label>
+      <div class="product-images">
+        <!-- Кофе -->
+        <div class="product-item">
+          <img src="кофе.jpg" alt="Кофе" class="product-image" id="coffee" data-price="350">
+          <div class="product-name">Кофе зерновой</div>
+          <div class="product-price">350 руб</div>
+        </div>
+
+        <!-- Чай -->
+        <div class="product-item">
+          <img src="чай.jpg" alt="Чай" class="product-image" id="tea" data-price="280">
+          <div class="product-name">Чай зеленый</div>
+          <div class="product-price">280 руб</div>
+        </div>
+
+        <!-- Шоколад -->
+        <div class="product-item">
+          <img src="9.jpg" alt="Шоколад" class="product-image" id="chocolate" data-price="450">
+          <div class="product-name">Шоколад горький</div>
+          <div class="product-price">450 руб</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <button id="calculate-btn" class="btn btn-primary">Подсчитать стоимость</button>
+    </div>
+
+    <div class="button-container">
+      <button id="reset-btn" class="btn btn-secondary">Сбросить</button>
+    </div>
+
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="calculator.js" defer></script>
+</body>
+</html>
